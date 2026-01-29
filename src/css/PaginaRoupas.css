@@ -1,0 +1,65 @@
+@font-face {
+    font-family: 'fonteElegante';
+    src: url('../fonts/ZalandoSansExpanded-VariableFont_wght.ttf');
+}
+
+* {
+    font-family: 'fonteElegante';
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    width: 100%;
+    background: #3d3d3d;
+    background: linear-gradient(0deg, rgba(61, 61, 61, 1) 0%, rgba(66, 66, 66, 1) 41%, rgba(107, 106, 106, 1) 73%, rgba(153, 153, 153, 1) 100%);
+}
+
+header {
+    text-align: center;
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+/* header > h1 {
+    color: white;
+} */
+
+header > a {
+    text-align: left;
+}
+
+#quadroRoupas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    row-gap: 5px;
+}
+
+main {
+    background-color: rgba(255, 255, 255, 0);
+    border: 5px solid black;
+    border-radius: 8px 8px 8px 8px;
+    border-image: linear-gradient(to bottom, black, white) 1;
+    padding: 7px 0px;
+}
+
+footer {
+    position: fixed;
+    bottom: 5px;
+    padding: 10px 0px;
+    text-align: center;
+    width: 100%;
+}
+
+a {
+    color: black;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 25%;
+    box-shadow: 1px 1px 14px 7px white;
+    text-decoration: none;
+}
+
